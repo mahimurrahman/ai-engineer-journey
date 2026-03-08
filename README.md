@@ -1,19 +1,37 @@
+
 # Mahimur Rahman
 **AI Systems Architect & Agentic Engineer**
 
-Building autonomous AI systems that combine large language models, dynamic tool orchestration, and external data to solve complex, real-world problems. 
-
-### 🎯 Core Focus Areas
-* **AI Agent Engineering:** Designing autonomous systems that reason, plan, and execute multi-step workflows.
-* **Tool-Calling Architectures:** Connecting frontier LLMs to APIs, databases, and external environments.
-* **Retrieval-Augmented Generation (RAG):** Building high-accuracy, hallucination-resistant document intelligence.
-* **Production Reliability:** Implementing structured outputs, fallback chains, and human-in-the-loop guardrails.
-
-### 🧠 Engineering Philosophy
-AI is most powerful when engineered as a stateful, predictable system rather than a raw prompt. My builds focus on observable execution, fault-tolerant architectures, and semantic precision. A model is just an engine; the true value lies in the vehicle built around it.
-
-### 💼 Business Impact
-Great AI engineering bridges the gap between raw model capability and bottom-line value. I architect systems specifically designed to eliminate operational bottlenecks, automate expensive knowledge work, and deliver measurable ROI. The ultimate metric of any AI product is not its technical complexity, but the human time it saves.
+AI systems can now reason, plan, and act autonomously.
+I am learning to build them — from scratch, in public, for real.
 
 ---
-⭐ *Exploring the intersection of autonomous agents and practical business automation.*
+
+### ⚡ What I'm Building
+- Autonomous agents that reason, plan, and execute multi-step workflows
+- RAG pipelines — document intelligence that retrieves and reasons, not hallucinates
+- Multi-agent systems — specialised agents coordinating toward complex goals
+- Voice agents — conversational AI with memory, context, and real-time response
+- Production systems — evals, fallbacks, observability, and safety. Always.
+
+### 🛠️ Stack
+**Models** `Claude` `GPT` `Gemini` `Llama` `DeepSeek` `Qwen`
+**Frameworks** `LangGraph` `CrewAI` `Pydantic AI` `MCP`
+**Memory** `Mem0` `Zep` `ChromaDB` `Qdrant`
+**Observability** `LangSmith` `AgentOps` `LangFuse`
+**Inference** `Groq` `Ollama` `Google AI Studio`
+**Voice** `Whisper` `Kokoro` `Vapi`
+**Automation** `Browser Use` `Playwright`
+
+### 🔁 How I Work
+Build first. Break it. Understand why. Ship publicly. Repeat.
+No tutorials. Real problems only. Every project deployed. Every failure documented.
+
+### 🎯 The Goal
+Not just to use AI — to direct it.
+Toward real problems. Real users. Measurable outcomes.
+Systems that save human time, at scale.
+
+---
+
+*The model is the engine. I build the vehicle.*
