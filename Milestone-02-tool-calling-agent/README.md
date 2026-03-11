@@ -1,94 +1,39 @@
-# Milestone 02 — Tool Calling AI Agent
+# Milestone 02 — Language Models & Tool Use
 
-This project demonstrates how an AI agent can use external tools to answer user questions.
+This week focuses on understanding how language models interact with external tools to form AI agents.
 
-Instead of only generating text like a chatbot, the agent can:
+## Concepts Learned
 
-• Search external information
-• Process data using tools
-• Combine results into a final answer
+Attention Mechanism  
+Function Calling  
+Tool Selection  
+Agent Loop Architecture  
+Context Window Management  
+Agent Safety (max iterations, error handling)
 
-This is the foundation of modern **AI agent systems**.
+## Experiments
 
----
+1. Tested Groq API
+2. Tested Gemini API
+3. Built simple tool call demo
+4. Implemented tool selection
+5. Built basic agent loop
+6. Tested tool error handling
 
-# Objective
+All experiments are inside the `experiments` folder.
 
-Build a simple AI agent that:
+## Project
 
-1. Receives a user question
-2. Decides which tool to use
-3. Executes the tool
-4. Uses the result to generate a final response
+Built a simple tool-calling AI agent that:
 
----
+- retrieves weather information
+- creates reminders
+- demonstrates multi-tool reasoning
 
-# Agent Architecture
+Project code is inside `project-agent`.
 
-User Question
-↓
-LLM reasoning
-↓
-Tool selection
-↓
-Tool execution
-↓
-Result returned
-↓
-Final response
+## Key Insight
 
----
-
-# Tools Implemented
-
-Tool 1 — Web Search
-Retrieves information from the internet.
-
-Tool 2 — Text Summarization
-Processes retrieved text into a short summary.
-
----
-
-# Example
-
-User Question:
-
-"Find the latest AI news and summarize the top trends."
-
-Agent Process:
-
-1. Call web search tool
-2. Retrieve results
-3. Summarize content
-4. Return answer
-
----
-
-# Project Structure
-
-```
-MILESTONE-02-TOOL-CALLING-AGENT
-│
-├── architecture
-├── research
-├── examples
-└── src
-```
-
----
-
-# Skills Learned
-
-• Tool calling
-• Agent reasoning loops
-• API integration
-• System architecture
-• AI agent design
-
----
-
-# Future Improvements
-
-• Allow LLM to dynamically choose tools
-• Add more tools (weather, news, calculator)
-• Deploy as an API service
+Language models do not execute tools themselves.  
+They generate structured outputs that describe which tool should be called.  
+The application code executes the tool and feeds the result back into the model.
